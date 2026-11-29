@@ -143,6 +143,11 @@ Welcome to my portfolio! This repository tracks my practical journey into networ
   * **Tools:** Windows Batch / CMD, schtasks, PowerShell
   * **Focus:** Automating host discovery telemetry collection into timestamped reports and configuring daily automated execution routines using Windows Task Scheduler (`schtasks`).
 
+### Windows Active Directory
+* **[Active Directory Domain Setup, FSMO Verification & Client Integration](./04_Playground/Windows-Active-Directory/AD-Lab1-Report.md)**
+  * **Tools:** Windows Server 2022, Windows 10 Enterprise, PowerShell, ADUC, VirtualBox
+  * **Focus:** Deploying an Active Directory forest (`corp.local`), verifying FSMO role placements, provisioning OUs, security groups, and domain accounts, joining client workstations via DNS SRV verification, and validating Kerberos authentication (`klist`) and time synchronization (`w32tm`).
+
 ---
 
 ## Certificates
