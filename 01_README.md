@@ -147,6 +147,9 @@ Welcome to my portfolio! This repository tracks my practical journey into networ
 * **[Active Directory Domain Setup, FSMO Verification & Client Integration](./04_Playground/Windows-Active-Directory/AD-Lab1-Report.md)**
   * **Tools:** Windows Server 2022, Windows 10 Enterprise, PowerShell, ADUC, VirtualBox
   * **Focus:** Deploying an Active Directory forest (`corp.local`), verifying FSMO role placements, provisioning OUs, security groups, and domain accounts, joining client workstations via DNS SRV verification, and validating Kerberos authentication (`klist`) and time synchronization (`w32tm`).
+* **[Active Directory Administration, Database Inspection & Security Auditing](./04_Playground/Windows-Active-Directory/AD-Lab2-Report.md)**
+  * **Tools:** Windows PowerShell, ADUC, Group Policy Management Editor, Windows Event Viewer, MMC (`schmmgt.dll`)
+  * **Focus:** Inspecting NTDS database and SYSVOL shares, auditing privileged group memberships and GPO user rights, analyzing Directory Service/DNS event logs, inspecting Kerberos TGS encryption, registering the AD Schema snap-in, and executing saved LDAP audit queries.
 
 ---
 
